@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>純 HTML 俄羅斯方塊</title>
+    <meta name="description" content="純 HTML/JS/CSS 實作的霓虹風格俄羅斯方塊">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>TETRIS</h1>
+        </div>
+        <div class="game-content">
+            <div class="main-board">
+                <canvas id="tetris" width="300" height="600"></canvas>
+                <div id="game-over-screen" class="hidden">
+                    <h2>GAME OVER</h2>
+                    <p>Score: <span id="final-score">0</span></p>
+                    <button id="restart-btn">Restart</button>
+                </div>
+                <div id="start-screen">
+                    <h2>READY?</h2>
+                    <button id="start-btn">Start Game</button>
+                </div>
+            </div>
+            <div class="side-panel">
+                <div class="panel-box">
+                    <h3>NEXT</h3>
+                    <canvas id="next-piece" width="120" height="120"></canvas>
+                </div>
+                <div class="panel-box">
+                    <h3>THEME</h3>
+                    <select id="theme-select" class="theme-dropdown">
+                        <option value="neon">Neon</option>
+                        <option value="cyberpunk">Cyberpunk</option>
+                        <option value="gameboy">Gameboy</option>
+                    </select>
+                </div>
+                <div class="panel-box">
+                    <h3>SCORE</h3>
+                    <p id="score">0</p>
+                </div>
+                <div class="panel-box">
+                    <h3>LEVEL</h3>
+                    <p id="level">1</p>
+                </div>
+                <div class="panel-box">
+                    <h3>LINES</h3>
+                    <p id="lines">0</p>
+                </div>
+                <div class="controls-hint">
+                    <p><b>&larr; &rarr;</b> : 移動</p>
+                    <p><b>&uarr; / X</b> : 右旋轉</p>
+                    <p><b>Z</b> : 左旋轉</p>
+                    <p><b>&darr;</b> : 加速下落</p>
+                    <p><b>Space</b> : 直接下落</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
